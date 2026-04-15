@@ -1,0 +1,15 @@
+name: FirstGithubActionWorkflow
+
+on:
+  push:
+    branches: [main]
+    
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Say Hello
+        run: echo "Hello Dost...!!!"
+
+      - name: Say Hello to user
+        run: echo "Hello $USER"  
