@@ -11,5 +11,8 @@ jobs:
       - name: Say Hello
         run: echo "Hello Dost...!!!"
 
+  hello:
+    runs-on: ubuntu-latest
+    steps:
       - name: Say Hello to user
         run: echo "Hello $USER"  
